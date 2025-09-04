@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Timebox Task Management App - Installation Manual</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; background: #f9f9f9; color: #222; }
+        h1, h2 { color: #2c3e50; }
+        code, pre { background: #eee; padding: 2px 6px; border-radius: 4px; }
+        ul { margin-bottom: 1em; }
+        .step { margin-bottom: 1.5em; }
+    </style>
+</head>
+<body>
+    <h1>Installation Manual</h1>
+    <h2>Timebox Task Management App</h2>
+    <div class="step">
+        <h3>1. Prerequisites</h3>
+        <ul>
+            <li>Windows, macOS, or Linux operating system</li>
+            <li><a href="https://nodejs.org/">Node.js</a> (v14 or newer)</li>
+            <li>npm (comes with Node.js)</li>
+        </ul>
+    </div>
+    <div class="step">
+        <h3>2. Download the App Source Code</h3>
+        <ul>
+            <li>Clone or download the project files to your computer.</li>
+            <li>Place all files in a folder, e.g., <code>timebomb</code>.</li>
+        </ul>
+    </div>
+    <div class="step">
+        <h3>3. Install Dependencies</h3>
+        <pre>npm install</pre>
+        <ul>
+            <li>Open a terminal or command prompt in the project folder.</li>
+            <li>Run the above command to install required packages.</li>
+        </ul>
+    </div>
+    <div class="step">
+        <h3>4. Run the App</h3>
+        <pre>npm start</pre>
+        <ul>
+            <li>In the same terminal, run the above command to start the app.</li>
+            <li>The app window should appear.</li>
+        </ul>
+    </div>
+    <div class="step">
+        <h3>5. Troubleshooting</h3>
+        <ul>
+            <li>Ensure Node.js is installed and available in your PATH.</li>
+            <li>If you see errors, check that all files are present and try running <code>npm install</code> again.</li>
+        </ul>
+    </div>
+    <div class="step">
+        <h3>6. Uninstallation</h3>
+        <ul>
+            <li>Delete the project folder to remove the app from your system.</li>
+        </ul>
+    </div>
+    <div class="step">
+        <h3>7. Packaging as an EXE (Windows)</h3>
+        <ul>
+            <li>Install <a href="https://www.electron.build/">electron-builder</a> as a dev dependency:</li>
+            <pre>npm install --save-dev electron-builder</pre>
+            <li>Add a build script to your <code>package.json</code>:
+                <pre>"build": "electron-builder --win --x64"</pre>
+            </li>
+            <li>Run the build command in your terminal:
+                <pre>npm run build</pre>
+            </li>
+            <li>After building, the EXE file will be found in the <code>dist</code> folder.</li>
+        </ul>
+        <p>For more options and details, see the <a href="https://www.electron.build/">electron-builder documentation</a>.</p>
+    </div>
+    <hr>
+    <p>For more help, visit the <a href="https://nodejs.org/en/docs/">Node.js documentation</a> or contact the app author.</p>
+</body>
+</html>

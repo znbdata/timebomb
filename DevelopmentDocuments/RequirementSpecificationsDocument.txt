@@ -1,0 +1,83 @@
+Timebox Task Management App: Project Specifications
+1. Introduction
+This document outlines the core specifications for a simple, user-friendly desktop application designed to help individuals manage tasks using the timeboxing method. The app will be built with Electron, ensuring cross-platform compatibility on Windows, macOS, and Linux. The primary goal is to provide a minimal interface that allows users to set a specific time limit for a task and focus on it without distractions.
+
+2. Core Features
+The application's functionality is centered around the timebox principle, with a focus on simplicity and ease of use.
+
+Task Entry: The user can input a single task they wish to focus on.
+
+Timebox Timer: A timer that counts down from a user-defined duration. The timer can be started, paused, and reset.
+
+Task Completion Notification: An audible and visual notification alerts the user when the timebox has expired.
+
+Task List: A queue to hold upcoming tasks. The user can switch between tasks in the list.
+
+3. User Interface (UI) Design
+The GUI will be designed with a clean, minimal aesthetic to prevent visual clutter and distractions.
+
+Main Screen:
+
+A prominent display for the task list, allowing the user to manage their queue of tasks.
+
+A small, low-profile display for the countdown timer, visible but not the main focus of the screen.
+
+A set of control buttons: Start, Pause, and Reset.
+
+Task Management:
+
+An input field for entering a new task.
+
+A button to add the new task to the queue.
+
+Notifications:
+
+A small, modal-like pop-up or a system notification will appear when the timer reaches zero.
+
+A pleasant, but attention-grabbing sound will play to signal the end of the timebox.
+
+4. User Workflow
+The typical user interaction with the application is straightforward and intuitive.
+
+The user launches the application.
+
+They enter tasks, for example, "Write project report," "Organize files," "Answer emails."
+
+The user selects a task from the list and sets a time duration, such as "30 minutes."
+
+The user clicks the Start button.
+
+The timer begins to count down from 30 minutes.
+
+If the user needs to stop, they can click Pause and later Start again to resume.
+
+Upon completion of the timebox, a notification alerts the user.
+
+The user can then switch to the next task on the list or enter a new task.
+
+5. Technical Specifications
+Framework: Electron
+
+Languages: HTML, CSS, JavaScript
+
+Platform Compatibility: Windows, macOS, Linux
+
+Data Storage: Local storage will be used for persistence, allowing the app to remember the last task and settings.
+
+Dependencies: No complex frameworks or libraries are required to maintain the app's minimal nature. Core JavaScript functionality will be sufficient for the timer logic and UI updates.
+
+---
+Update as of August 30, 2025:
+
+The current implementation consists of the following:
+- All main content is wrapped in a <div class="container"> for a fixed, narrow width (CSS max-width: 260px).
+- The UI includes:
+  - A single input field for entering tasks and an add button.
+  - A task list displayed below the input.
+  - A timer section with Start, Pause, and Reset buttons.
+- The timer and task list are managed in the UI, but only one task can be entered at a time.
+- No code for notifications (visual or sound) or persistent storage is present in the provided files.
+- The app uses only HTML, CSS, and JavaScript, with no external frameworks.
+
+Refer to index.html, styles.css, and renderer.js for the current structure and logic.
+---
