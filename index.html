@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Timebomb Task Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div id="timer-container">
+            <div class="timer-row">
+                <div class="timer" id="timer">30:00</div>
+                <button id="startBtn" title="Start">⏯️</button>
+                <button id="pauseBtn" title="Pause">⏸️</button>
+                <button id="resetBtn" title="Reset">🔄</button>
+            </div>
+            <h2 id="current-task"></h2>
+            <hr>
+        </div>
+            <div style="display: flex; gap: 8px; align-items: center; margin-bottom: 8px;">
+            <input type="text" id="taskInput" placeholder="Task name, minutes" style="flex: 1;">
+            <button id="addTaskBtn" style="padding: 4px 10px; font-size: 14px;">+</button>
+        </div>
+        <hr>
+        <div id="task-list-container">
+            <ul id="task-list"></ul>
+        </div>
+
+    </div>
+    <script src="renderer.js"></script>
+</body>
+</html>
